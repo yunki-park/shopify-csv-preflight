@@ -1,0 +1,2 @@
+synthetic-*.csv text eol=lf
+product_template.csv -text -whitespace

@@ -1,0 +1,13 @@
+﻿URL handle,Title,SKU,Option1 name,Option1 value,Option2 name,Option2 value,Option3 name,Option3 value,Product image URL,Image position,Vendor
+desk-tray,Desk Tray,ML-01-1,Color,Clay,,,,,,,
+desk-tray,Repeated title,ML-01-1,Shade,Clay,,,,,,,
+desk-tray,,ML-01-3,,clay,,,,,,,
+,Cable Wrap,ML-02-1,Color,Clay,,,,,,,
+bad_handle,Field Pouch,,Color,Clay,,,,,,,
+book-sleeve,,ML-04-1,Color,,,,,,,,
+pen-roll,Pen Roll,ML-05-1,Color,Clay,,,Finish,Matte,,,
+card-case,Card Case,ML-06-1,Color,Clay,color,Moss,,,,,
+desk-tray,,ML-01-4,,Moss,,,,,,,
+desk-tray,,,,,,,,,https://example.invalid/tray.png,2,
+desk-typo,,,,,,,,,https://example.invalid/typo.png,3,
+short-row,Too few columns

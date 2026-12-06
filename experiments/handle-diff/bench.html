@@ -1,0 +1,27 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>handle-diff bench</title>
+<!-- Experimental benchmark page (not a product UI). Serve this folder over local HTTP and open ?set=a or ?set=b.
+     Reads data/<set>/import.csv and data/<set>/store.csv and runs compare() from handlematch.cjs 5 times.
+     Reading and comparing finish synchronously during load so headless Chrome --dump-dom captures the result. -->
+<pre id="out">running</pre>
+<script>var module = { exports: {} };</script>
+<script src="handlematch.cjs"></script>
+<script>
+try {
+  const { compare } = module.exports;
+  const set = new URLSearchParams(location.search).get("set") || "a";
+  const get = (n) => { const x = new XMLHttpRequest(); x.open("GET", `data/${set}/${n}.csv`, false); x.send(); return x.responseText; };
+  const imp = get("import"), store = get("store");
+  const runs = [];
+  let counts = {};
+  for (let i = 0; i < 5; i++) {
+    const t0 = performance.now();
+    const f = compare(imp, store);
+    runs.push(+((performance.now() - t0) / 1000).toFixed(3));
+    counts = {};
+    for (const x of f) counts[x.type] = (counts[x.type] || 0) + 1;
+  }
+  document.getElementById("out").textContent = "RESULT " + JSON.stringify({ set, ua: navigator.userAgent, runs_s: runs, counts });
+} catch (e) { document.getElementById("out").textContent = "ERROR " + e; }
+</script>

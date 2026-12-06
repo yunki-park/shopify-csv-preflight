@@ -1,0 +1,41 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Option3 Name,Option3 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Variant Barcode,Image Src,Image Position,Image Alt Text,Gift Card,SEO Title,SEO Description,Variant Image,Variant Weight Unit,Cost per item,Price / International,Compare At Price / International,Status
+ceramic-cup-1,Ceramic Cup 1,<p>Wheel thrown.</p>,Example Kiln,,Cup,ceramic,true,Size,Small,Glaze,Ash,,,CC1-S-A,300,shopify,4,deny,manual,18.00,,true,true,,https://cdn.example.com/cc1-1.jpg,1,,false,,,,g,6.00,21.00,,active
+ceramic-cup-1,,,,,,,,,Small,,Clay,,,CC1-S-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-1,,,,,,,,,Large,,Ash,,,CC1-L-A,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-1,,,,,,,,,Large,,Clay,,,CC1-L-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-1,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.example.com/cc1-2.jpg,2,,,,,,,,,,
+ceramic-cup-2,Ceramic Cup 2,<p>Wheel thrown.</p>,Example Kiln,,Cup,ceramic,true,Size,Small,Glaze,Ash,,,CC2-S-A,300,shopify,4,deny,manual,18.00,,true,true,,https://cdn.example.com/cc2-1.jpg,1,,false,,,,g,6.00,21.00,,active
+ceramic-cup-2,,,,,,,,,Small,,Clay,,,CC2-S-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-2,,,,,,,,,Large,,Ash,,,CC2-L-A,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-2,,,,,,,,,Large,,Clay,,,CC2-L-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-2,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.example.com/cc2-2.jpg,2,,,,,,,,,,
+ceramic-cup-3,Ceramic Cup 3,<p>Wheel thrown.</p>,Example Kiln,,Cup,ceramic,true,Size,Small,Glaze,Ash,,,CC3-S-A,300,shopify,4,deny,manual,18.00,,true,true,,https://cdn.example.com/cc3-1.jpg,1,,false,,,,g,6.00,21.00,,active
+ceramic-cup-3,,,,,,,,,Small,,Clay,,,CC3-S-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-3,,,,,,,,,Large,,Ash,,,CC3-L-A,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-3,,,,,,,,,Large,,Clay,,,CC3-L-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-3,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.example.com/cc3-2.jpg,2,,,,,,,,,,
+ceramic-cup-4,Ceramic Cup 4,<p>Wheel thrown.</p>,Example Kiln,,Cup,ceramic,true,Size,Small,Glaze,Ash,,,CC4-S-A,300,shopify,4,deny,manual,18.00,,true,true,,https://cdn.example.com/cc4-1.jpg,1,,false,,,,g,6.00,21.00,,active
+ceramic-cup-4,,,,,,,,,Small,,Clay,,,CC4-S-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-4,,,,,,,,,Large,,Ash,,,CC4-L-A,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-4,,,,,,,,,Large,,Clay,,,CC4-L-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-4,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.example.com/cc4-2.jpg,2,,,,,,,,,,
+ceramic-cup-5,Ceramic Cup 5,<p>Wheel thrown.</p>,Example Kiln,,Cup,ceramic,true,Size,Small,Glaze,Ash,,,CC5-S-A,300,shopify,4,deny,manual,18.00,,true,true,,https://cdn.example.com/cc5-1.jpg,1,,false,,,,g,6.00,21.00,,active
+ceramic-cup-5,,,,,,,,,Small,,Clay,,,CC5-S-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-5,,,,,,,,,Large,,Ash,,,CC5-L-A,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-5,,,,,,,,,Large,,Clay,,,CC5-L-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-5,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.example.com/cc5-2.jpg,2,,,,,,,,,,
+ceramic-cup-6,Ceramic Cup 6,<p>Wheel thrown.</p>,Example Kiln,,Cup,ceramic,true,Size,Small,Glaze,Ash,,,CC6-S-A,300,shopify,4,deny,manual,18.00,,true,true,,https://cdn.example.com/cc6-1.jpg,1,,false,,,,g,6.00,21.00,,active
+ceramic-cup-6,,,,,,,,,Small,,Clay,,,CC6-S-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-6,,,,,,,,,Large,,Ash,,,CC6-L-A,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-6,,,,,,,,,Large,,Clay,,,CC6-L-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-6,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.example.com/cc6-2.jpg,2,,,,,,,,,,
+ceramic-cup-7,Ceramic Cup 7,<p>Wheel thrown.</p>,Example Kiln,,Cup,ceramic,true,Size,Small,Glaze,Ash,,,CC7-S-A,300,shopify,4,deny,manual,18.00,,true,true,,https://cdn.example.com/cc7-1.jpg,1,,false,,,,g,6.00,21.00,,active
+ceramic-cup-7,,,,,,,,,Small,,Clay,,,CC7-S-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-7,,,,,,,,,Large,,Ash,,,CC7-L-A,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-7,,,,,,,,,Large,,Clay,,,CC7-L-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-7,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.example.com/cc7-2.jpg,2,,,,,,,,,,
+ceramic-cup-8,Ceramic Cup 8,<p>Wheel thrown.</p>,Example Kiln,,Cup,ceramic,true,Size,Small,Glaze,Ash,,,CC8-S-A,300,shopify,4,deny,manual,18.00,,true,true,,https://cdn.example.com/cc8-1.jpg,1,,false,,,,g,6.00,21.00,,active
+ceramic-cup-8,,,,,,,,,Small,,Clay,,,CC8-S-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-8,,,,,,,,,Large,,Ash,,,CC8-L-A,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-8,,,,,,,,,Large,,Clay,,,CC8-L-C,300,shopify,4,deny,manual,18.00,,true,true,,,,,,,,,g,6.00,21.00,,
+ceramic-cup-8,,,,,,,,,,,,,,,,,,,,,,,,,https://cdn.example.com/cc8-2.jpg,2,,,,,,,,,,

@@ -1,0 +1,100 @@
+{
+  "rows": 12,
+  "issues": [
+    {
+      "code": "utf8_bom",
+      "severity": "info",
+      "line": null
+    },
+    {
+      "code": "non_lf_newlines",
+      "severity": "info",
+      "line": null
+    },
+    {
+      "code": "duplicate_product_heading",
+      "severity": "warning",
+      "line": 3
+    },
+    {
+      "code": "inconsistent_option_names",
+      "severity": "error",
+      "line": 3
+    },
+    {
+      "code": "duplicate_variant",
+      "severity": "error",
+      "line": 3,
+      "first_line": 2
+    },
+    {
+      "code": "duplicate_sku",
+      "severity": "warning",
+      "line": 3,
+      "first_line": 2
+    },
+    {
+      "code": "case_variant_match",
+      "severity": "warning",
+      "line": 4,
+      "first_line": 2
+    },
+    {
+      "code": "missing_handle",
+      "severity": "error",
+      "line": 5
+    },
+    {
+      "code": "handle_format",
+      "severity": "warning",
+      "line": 6
+    },
+    {
+      "code": "missing_sku",
+      "severity": "warning",
+      "line": 6
+    },
+    {
+      "code": "missing_product_title",
+      "severity": "error",
+      "line": 7
+    },
+    {
+      "code": "incomplete_option",
+      "severity": "error",
+      "line": 7,
+      "slot": 1
+    },
+    {
+      "code": "option_slot_gap",
+      "severity": "error",
+      "line": 8
+    },
+    {
+      "code": "duplicate_option_name",
+      "severity": "error",
+      "line": 9
+    },
+    {
+      "code": "noncontiguous_handle",
+      "severity": "error",
+      "line": 10
+    },
+    {
+      "code": "column_count",
+      "severity": "error",
+      "line": 13
+    },
+    {
+      "code": "orphan_image_row",
+      "severity": "warning",
+      "line": 12
+    },
+    {
+      "code": "image_rows_skipped",
+      "severity": "info",
+      "line": null,
+      "count": 2
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+Handle,Title,Option1 Name,Option1 Value,Option2 Name,Option2 Value,Variant SKU,Variant Barcode
+shirt-a,A,Size,S,Color,Black,A-1,N/A
+shirt-a,,,M,,Black,A-2,N/A
+shirt-b,B,Size,S,Color,Black,GEN,N/A
+shirt-c,C,Size,S,Color,Black,GEN,0000000000000

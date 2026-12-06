@@ -1,0 +1,6 @@
+Handle,Title,Option1 Name,Option1 Value,Variant SKU,Variant Barcode
+brand-new,New,Size,S,NEW-1,none
+brand-new2,New2,Size,S,GEN,
+shirt-a,A,Size,S,A-1,N/A
+shirt-a,,,M,A-2,N/A
+SHIRT-A-UPPER,,Size,S,,

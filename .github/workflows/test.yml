@@ -1,0 +1,33 @@
+name: test
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        python-version: ["3.9", "3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Unit tests
+        run: python -B -m unittest -v
+      - name: Example outputs match expected JSON
+        shell: bash
+        run: |
+          set +e
+          python preflight.py examples/catalog-valid.csv > valid.out; v=$?
+          python preflight.py examples/catalog-invalid.csv > invalid.out; i=$?
+          set -e
+          test "$v" = 0 && test "$i" = 1
+          python -c "import sys; [sys.exit(f'{a} differs') for a, b in [('valid.out', 'examples/expected-valid.json'), ('invalid.out', 'examples/expected-invalid.json')] if open(a, encoding='utf-8').read() != open(b, encoding='utf-8').read()]"

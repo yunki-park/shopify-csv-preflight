@@ -1,0 +1,4 @@
+# Preserve the encoding and newline conditions demonstrated by the samples.
+catalog-valid.csv text eol=lf
+catalog-invalid.csv -text whitespace=cr-at-eol
+expected-*.json text eol=lf

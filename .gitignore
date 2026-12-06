@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Official Shopify template: download it yourself (see fixtures/README.md); not redistributed here.
+fixtures/product_template.csv
+# handle-diff experiment outputs
+experiments/handle-diff/data/
+experiments/handle-diff/out*/
+*.zip
+.DS_Store
