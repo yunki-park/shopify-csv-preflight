@@ -23,7 +23,7 @@ All 33 diagnostic codes, with a suggested next step for each, are in **[DIAGNOST
 Install Python 3.9 or newer from <https://www.python.org/downloads/> if you don't have it. Then clone the repository or download it as a ZIP and extract it. Nothing else is required.
 
 ```sh
-git clone <repository-url> shopify-csv-preflight
+git clone https://github.com/yunki-park/shopify-csv-preflight.git
 cd shopify-csv-preflight
 ```
 
