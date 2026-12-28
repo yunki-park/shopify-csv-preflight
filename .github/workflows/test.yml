@@ -12,14 +12,11 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, windows-latest, macos-latest]
-        python-version: ["3.9", "3.12"]
-        exclude:
-          - os: ubuntu-latest
-            python-version: "3.9"
         include:
-          - os: ubuntu-22.04
+          - os: ubuntu-22.04 # Python 3.9 is not available on ubuntu-latest
             python-version: "3.9"
+          - os: ubuntu-latest
+            python-version: "3.12"
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4

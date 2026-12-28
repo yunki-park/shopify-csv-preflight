@@ -4,7 +4,7 @@
 
 - Published as open source under the MIT License. The guide now describes downloading from the repository.
 - The test for Shopify's official product template is skipped unless you download the file yourself (see `fixtures/README.md`).
-- Added GitHub Actions tests on Ubuntu, Windows and macOS with Python 3.9 and 3.12.
+- Added GitHub Actions tests on Linux (Ubuntu) with Python 3.9 and 3.12.
 - No change to the checker's behaviour.
 
 ## 1.1.0 (2026-12-06)
