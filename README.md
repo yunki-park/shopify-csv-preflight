@@ -92,7 +92,7 @@ Keep an untouched copy of your original export anyway, and import a small batch 
 ## Limitations
 
 - **Not verified against real store imports.** The rules come from Shopify's public help pages (checked 2026-12-06) and were tested on synthetic catalogs and Shopify's public sample template. Nobody has yet confirmed against a live store that every finding matches what the importer does. A clean result does not guarantee a successful import or that store data is preserved.
-- **Windows has not been tested on a real machine.** It runs in CI on Windows (see below), but the PowerShell instructions have not been followed end to end by a person.
+- **Windows has not been tested on a real machine.** CI no longer runs on Windows (see below), and the PowerShell instructions have not been followed end to end by a person.
 - Duplicate SKUs are only detected within the file, not against your store.
 - Out of scope: creating new products, image URL availability, prices, inventory, other Shopify CSV types (customers, orders, inventory) and other platforms.
 - The mapping from older column names (`Handle`, `Variant SKU`, …) to current ones is this tool's own; Shopify does not publish one.
@@ -109,7 +109,7 @@ py -3 -B -m unittest -v            # Windows
 
 One test runs against Shopify's official product template, which is not included in this repository. It is skipped unless you download the file; see [fixtures/README.md](fixtures/README.md).
 
-CI runs the suite on Ubuntu, Windows and macOS with Python 3.9 and 3.12 ([.github/workflows/test.yml](.github/workflows/test.yml)).
+CI runs the suite on Linux (Ubuntu) only, with Python 3.9 and 3.12 ([.github/workflows/test.yml](.github/workflows/test.yml)). Windows and macOS are not tested automatically; the suite last passed on both in [the CI run of 2026-12-06](https://github.com/yunki-park/shopify-csv-preflight/actions/runs/47665532276).
 
 Other scripts:
 
